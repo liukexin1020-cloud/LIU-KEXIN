@@ -1,0 +1,7 @@
+{
+  "name": "Love Echo",
+  "description": "Reveal honest, affectionate thoughts hidden inside floating bubbles.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
